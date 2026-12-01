@@ -7,3 +7,20 @@ __pycache__/
 ~$*
 .idea/
 .vscode/
+
+# Credentials, browser sessions, and private supplier exports.
+.env
+.env.*
+!.env.example
+credentials.json
+credentials/
+secrets/
+*.pem
+*.key
+cookies.txt
+*cookies*.json
+storage-state*.json
+browser-profile/
+.browser/
+data/private/**
+!data/private/.gitkeep

@@ -1,0 +1,21 @@
+---
+description: Feasibility-study constraints, evidence rules, and file ownership
+alwaysApply: true
+---
+
+# Drop-It-Like-Its-Hot
+
+This repository is a $0 feasibility study of legitimate wholesale dropshipping on eBay. It is not a storefront.
+
+Read `AGENTS.md`, `Thesis.md`, and `methodology.md` before research or analysis.
+
+- Do not fabricate prices, sales, policies, or product matches. Leave unknown cells blank.
+- Do not start the 100-product sample until `methodology.md` says the procedure is approved.
+- Do not buy subscriptions, register a business, create listings, or deploy a store.
+- Do not bypass site logins or access limits. Stop and ask for help.
+- Supplier research writes `data/sample_manifest.csv` before lock, supplier columns in `data/products.csv`, and `data/suppliers.csv`.
+- Market research writes eBay columns in `data/products.csv` only after the manifest is locked.
+- The financial analyst writes `scripts/`, `research/`, `tests/`, and `reports/`. It does not edit raw observations.
+- The lead agent appends `data/sources.csv` and `research_log.md`.
+- A blank cost is unknown, not zero.
+- Fully qualified means the pass rule in `methodology.md`. Tiers A–D describe contribution only.

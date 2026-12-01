@@ -24,3 +24,9 @@ Blockers before any sample:
 The sampling procedure in `methodology.md` is a proposal. It has not been approved and it has not been run.
 
 `data/products.csv` and `data/sample_manifest.csv` are headers only, on purpose.
+
+## 2026-11-30 — agent roles
+
+Added three project subagents and `AGENTS.md`. No catalog was opened. No account was created. The sampling procedure is still a proposal.
+
+File ownership stays on the existing sheets. Supplier observations and eBay observations share `data/products.csv` in separate columns. The calculator already reads that file, so a second raw workbook was not created.

@@ -92,3 +92,14 @@ After sign-in, and only after this procedure is accepted:
 5. Run `python3 scripts/calculate_profitability.py` and commit the sheet, the workbook, and the source log together.
 
 Active listing prices are not a substitute for completed sales. A missing Product Research field stays blank.
+
+## Financial tiers
+
+These labels describe contribution at the competitive delivered price. They do not replace the pass rule. `research/profitability.py` still scores only the $7 and 20% targets. It does not write a tier column yet.
+
+- Tier A: contribution at least $7 and margin at least 20%.
+- Tier B: contribution at least $4 and margin at least 12%, and the row is not Tier A.
+- Tier C: contribution at least $2 and margin at least 8%, and the row is not Tier A or B.
+- Tier D: anything below Tier C.
+
+A fully qualified product meets the whole pass rule. That includes Tier A economics plus demand, an exact match, inventory, fulfillment, authorization, handling, returns, and clear restrictions. The go / no-go counts use fully qualified products only. Tiers B and C are reported separately and are not treated as expected sales.
