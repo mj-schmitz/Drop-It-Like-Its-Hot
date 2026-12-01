@@ -1,0 +1,8 @@
+data_needed,where_to_get_it,cost,sign_in_required,available_now,status,notes
+eBay fee schedule and dropshipping rule,Public eBay help pages,$0,no,yes,done,Recorded in data/platform_fees.csv and data/sources.csv on 2026-11-30.
+Wholesale2B plan price and the 5% handling fee,Public Wholesale2B pricing and help pages,$0,no,yes,done,Viewing prices is free. Paying for a selling plan is not approved.
+Wholesale unit price stock shipping returns MAP and eBay authorization,Wholesale2B catalog after a free account sign-in,$0 to view,yes,no,blocked,"Homepage checked 2026-11-30. It showed Login Signup and a free-trial popup. No catalog was opened. Promotional prices on the homepage were not copied into the product sheet."
+Completed sales median sold price and number of sellers,eBay Seller Hub Product Research at https://www.ebay.com/sh/research,$0 if Seller Hub is available,yes,no,blocked,October 2024 seller update says desktop Seller Hub opt-in requires one prior sale. No listing will be created for this study.
+Monthly selling limit,Seller Hub Overview Monthly limits,$0,yes,no,blocked,Needed only before any live test. Not needed to finish the paper sample.
+Sourcing Insights,Seller Hub Research tab,Basic Store or higher,yes,no,out of scope,Paid subscription. Not approved.
+Product sample of 100 items,Wholesale2B then eBay Product Research,$0 if both logins work,yes,no,waiting,Do not start until the sampling procedure in methodology.md is approved.

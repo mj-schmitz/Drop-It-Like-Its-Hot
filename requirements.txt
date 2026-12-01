@@ -1,0 +1,7 @@
+# Pinned analysis stack for Python 3.12.
+pandas==3.1.2
+openpyxl==3.1.5
+numpy==2.5.5
+python-dateutil==4.0.0
+et-xmlfile==2.0.0
+tzdata==2026.6
